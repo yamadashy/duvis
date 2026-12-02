@@ -41,10 +41,10 @@ default = ["ui"]
 ui = ["dep:axum", "dep:tokio", "dep:open"]
 
 [dependencies]
-clap = { version = "4.6.7", features = ["derive"] }
+clap = { version = "4.6.10", features = ["derive"] }
 serde = { version = "1.0.229", features = ["derive"] }
 serde_json = "1.0.154"
-anyhow = "1.0.104"
+anyhow = "1.0.105"
 rayon = "1.12.0"
 axum = { version = "0.8.9", optional = true }
 tokio = { version = "1.54.1", features = ["rt-multi-thread", "macros"], optional = true }
@@ -52,7 +52,7 @@ open = { version = "5.4.5", optional = true }
 # Compiled glob matchers for `--name` filters. `GlobSet` lets us test a
 # filename against several patterns in one walk-step without rebuilding
 # the matcher per entry.
-globset = "0.4.21"
+globset = "0.4.22"
 # TOON (Token-Oriented Object Notation) encoder for the `--toon` output.
 # Default features pull in a full CLI/TUI (clap, ratatui, image, syntect,
 # ...) we don't need — `default-features = false` keeps just the library
