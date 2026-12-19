@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795799688420,
+  "lastUpdate": 1797642647042,
   "repoUrl": "https://github.com/yamadashy/duvis",
   "entries": {
     "duvis Performance": [
@@ -1755,6 +1755,51 @@ window.BENCHMARK_DATA = {
             "range": "±13.34",
             "unit": "ms",
             "extra": "Median of 20 runs\nQ1: 345.95ms, Q3: 359.29ms\nMin: 342.7ms, Max: 374.85ms"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "koukun0120@gmail.com",
+            "name": "Kazuki Yamada",
+            "username": "yamadashy"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "578e7c27d105f8d02fe5de70f3c29b263ae1e4d6",
+          "message": "Merge pull request #59 from yamadashy/renovate/github-actions\n\nchore(deps): update dependency node to v26.15.0",
+          "timestamp": "2026-12-19T10:05:35+09:00",
+          "tree_id": "92aeb555bc4a4b87b6692b1a3a31f1dcc402d0c8",
+          "url": "https://github.com/yamadashy/duvis/commit/578e7c27d105f8d02fe5de70f3c29b263ae1e4d6"
+        },
+        "date": 1797642646577,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "duvis scan (50k files) [macOS]",
+            "value": 176.6,
+            "range": "±50.32",
+            "unit": "ms",
+            "extra": "Median of 30 runs\nQ1: 156.26ms, Q3: 206.58ms\nMin: 94.28ms, Max: 236.64ms"
+          },
+          {
+            "name": "duvis scan (50k files) [Linux]",
+            "value": 42.7,
+            "range": "±0.63",
+            "unit": "ms",
+            "extra": "Median of 20 runs\nQ1: 42.32ms, Q3: 42.95ms\nMin: 41.95ms, Max: 43.88ms"
+          },
+          {
+            "name": "duvis scan (50k files) [Windows]",
+            "value": 578.53,
+            "range": "±13.73",
+            "unit": "ms",
+            "extra": "Median of 20 runs\nQ1: 574.11ms, Q3: 587.84ms\nMin: 571.71ms, Max: 621.93ms"
           }
         ]
       }
